@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <title>Submit Review Kopi</title>
+  
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background: #f0f0f0; 
+      margin: 0;
+      height: 100vh;
+  
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    form { 
+      width: 100%;
+      max-width: 420px; 
+      background: white; 
+      padding: 30px; 
+      border-radius: 12px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+  
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+  
+    input { 
+      width: 90%; 
+      margin: 12px 0; 
+      padding: 12px; 
+      border: 1px solid #ccc; 
+      border-radius: 8px;
+      font-size: 15px;
+    }
+  
+    button { 
+      padding: 12px; 
+      width: 100%; 
+      background: #333; 
+      color: white; 
+      border: none; 
+      border-radius: 8px; 
+      font-size: 16px;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+  
+    button:hover { 
+      background: #555; 
+    }
+  </style>
+
+</head>
+<body>
+
+  <form action='/api/reviews' method='POST'>
+    <h2>Riview Skenanya Dong</h2>
+  
+    <input type='text' name='name' placeholder='Nama' required>
+    <input type='text' name='coffee' placeholder='Jenis Kopi' required>
+    <input type='number' name='rating' placeholder='Ratingmu' min='1' max='5' required>
+  
+    <button type='submit'>Kirim!</button>
+  </form>
+
+</body>
+</html>
